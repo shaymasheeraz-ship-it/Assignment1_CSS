@@ -1,0 +1,65 @@
+body{
+ background-color: #E6F2DD; 
+}
+
+h1{
+    text-align: center;
+    color:darkgoldenrod;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 900;
+  font-size:40px;
+  padding-top: 20px;
+}
+.page0{
+    display: flex;
+    padding: 20px;
+    gap:20px;
+}
+
+.page1{
+    font-size: small;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+line-height: 1.6;
+color: darkgreen;
+text-align:justify;
+
+ 
+}
+
+.page2{
+     font-size: small;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+line-height: 1.6;
+color: black;
+text-align:justify;
+ 
+}
+
+.page3{
+     font-size: small;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+line-height: 1.6;
+color:darkgreen;
+text-align:justify;
+}
+
+
+.footer{
+   
+    text-align: center;
+}
+.footer1{
+   
+    text-decoration: none;
+    color: #760031;
+}
+.footer2{
+     font-weight: 700;
+    color:#5E244E;
+}
+.footer3{
+    text-align: center;
+}
+
+
+ 
